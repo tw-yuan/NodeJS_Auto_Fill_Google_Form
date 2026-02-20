@@ -10,6 +10,6 @@
   "license": "ISC",
   "dependencies": {
     "request": "^2.88.2",
-    "shelljs": "^0.8.5"
+    "shelljs": "^0.10.0"
   }
 }
